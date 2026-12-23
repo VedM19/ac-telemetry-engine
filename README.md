@@ -2,7 +2,7 @@
 
 Windows shared-memory telemetry readers for Assetto Corsa, implemented in C++17 and .NET 8/C#.
 
-The readers attach to Assetto Corsa's `acpmf_physics` shared-memory block and expose live physics telemetry, including speed, RPM, gear, throttle, brake, fuel, and tyre temperatures.
+The readers attach to Assetto Corsa's `acpmf_physics` shared-memory block and expose live physics telemetry, including speed, RPM, gear, throttle, brake, fuel, and tire temperatures.
 
 ## Demo
 
